@@ -1,3 +1,8 @@
+# .
+
+She left one thing behind.
+https://github.com/mara-solenne/ghost-notes/raw/main/banner.jpg
+
 -----BEGIN PGP SIGNED MESSAGE-----
 Hash: SHA512
 
